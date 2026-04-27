@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/jsonpatch"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "python3-jsonpatch",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-jsonpatch"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.33-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "41dd12f6e1cb3751bacb149c9bd8451fac2cf59fd9184f23407d415410596512"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "926d37169e8f6e575d9eaa801d5972f9bdaf12b38cc2975eb7152a4aa27efc37"
+        }
+      ],
+      "purl": "pkg:rpm/python3-jsonpatch@1.33-1",
+      "type": "library",
+      "version": "1.33-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9fcd4009c41e6d12348b4a0ff2563ba56a2923a7dfee731d004e212e1ee5030c"
+        }
+      ],
+      "name": "jsonpatch-1.33.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/42/78/18813351fe5d63acad16aec57f94ec2b70a09e53ca98145589e185423873/jsonpatch-1.33.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "jsonpatch-1.33.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "jsonpatch",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-jsonpatch"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-jsonpatch"
+        }
+      ],
+      "purl": "pkg:pypi/jsonpatch@1.33",
+      "type": "library",
+      "version": "1.33"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/jsonpatch"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "python3-jsonpatch",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-jsonpatch"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.33-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "41dd12f6e1cb3751bacb149c9bd8451fac2cf59fd9184f23407d415410596512"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "926d37169e8f6e575d9eaa801d5972f9bdaf12b38cc2975eb7152a4aa27efc37"
+        }
+      ],
+      "purl": "pkg:rpm/python3-jsonpatch@1.33-1",
+      "type": "library",
+      "version": "1.33-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "jsonpatch-1.33.tar.gz",
+      "gost12": "2a63f5054d1f050049778b52e88fc430595d3d6f003099682df80e5dd3028ec3",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "jsonpatch-1.33.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/42/78/18813351fe5d63acad16aec57f94ec2b70a09e53ca98145589e185423873/jsonpatch-1.33.tar.gz",
+      "sha256": "9fcd4009c41e6d12348b4a0ff2563ba56a2923a7dfee731d004e212e1ee5030c",
+      "size": 21699,
+      "token": "https://files.pythonhosted.org/packages/42/78/18813351fe5d63acad16aec57f94ec2b70a09e53ca98145589e185423873/jsonpatch-1.33.tar.gz",
+      "wanted": "jsonpatch-1.33.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-jsonpatch",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.33-1",
+    "name": "python3-jsonpatch",
+    "release": "1",
+    "version": "1.33"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-jsonpatch.spec",
+    "gost12": "59aba9454d9d3a548af0b77a4e9af61b25949558638ff4238ec3b11aed991d0a",
+    "preprocessed_sha256": "6f952eb5aedafd8fd6a4d38de2b688f566607e38d0f4ae2d7093b16f59c2edae",
+    "sha256": "41dd12f6e1cb3751bacb149c9bd8451fac2cf59fd9184f23407d415410596512"
+  }
+}
